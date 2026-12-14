@@ -1,5 +1,5 @@
 # AI Blocklist — plain domain list (each entry also covers its subdomains)
-# 211 entries · updated 2026-10-15
+# updated 12-14-26
 
 api.minimax.chat
 api.mistral.ai
