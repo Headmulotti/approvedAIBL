@@ -55,7 +55,6 @@ heygen.com
 hf.co
 hf.space
 higgsfield.ai
-huggingface.co
 humata.ai
 ideogram.ai
 janitorai.com
@@ -76,8 +75,6 @@ lumalabs.ai
 magnific.ai
 magnific.com
 manus.im
-meta-agents-apps.workers.dev
-meta.ai
 metaaiusercontent.com
 midjourney.com
 minimax.chat
@@ -86,7 +83,6 @@ minimaxi.com
 mistral.ai
 monica.im
 moonshot.cn
-muse.ai
 napkin.ai
 nomi.ai
 novelai.net
